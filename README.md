@@ -2,6 +2,8 @@
 
 > Point it at any website and get that site's design system: palette, fonts, type scale, spacing, radii, shadows and contrast. Export it as CSS variables, SCSS, a Tailwind theme or design-token JSON.
 
+© 2026 Imudaypamu · Source: [github.com/Imudaypamu/design-inspector](https://github.com/Imudaypamu/design-inspector)
+
 **Design Inspector** is a Microsoft Edge and Google Chrome extension for front-end developers and designers. Click the toolbar button and a side panel opens next to the page. It reads the computed style of every visible element (up to 6,000), so it sees what the browser actually renders, not what a stylesheet says. Logged-in apps and pages built from CSS-in-JS work too.
 
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-1757ac) ![Edge](https://img.shields.io/badge/Edge-supported-0078d7) ![Chrome](https://img.shields.io/badge/Chrome-supported-4285f4) ![Side panel](https://img.shields.io/badge/UI-side%20panel-e24d8b)
@@ -108,5 +110,5 @@ Workflow: `feature/*` → `develop` → `release` → `main` (tagged `vX.Y.Z`).
 
 ## License
 
-[MIT](LICENSE) © Imudaypamu
+[MIT](LICENSE) · © 2026 Imudaypamu · Source: [github.com/Imudaypamu/design-inspector](https://github.com/Imudaypamu/design-inspector)
 <!-- common:end -->
